@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+link_report.txt
+.env
+.venv/
+venv/
